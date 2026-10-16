@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Shreyash Jadhav, a third-year B.Tech student in Electronics and Computer Engineering with a strong interest in Artificial Intelligence, Machine Learning, Embedded Systems, and Web Development. I enjoy building innovative projects that combine AI and software to solve real-world problems.<br><br>I have worked on AI-powered applications, Edge AI systems, and hackathon projects using Python, TensorFlow, PyTorch, NLP, and modern AI tools. I am constantly learning new technologies, exploring Agentic AI and Generative AI, and looking for opportunities to create impactful solutions through technology.<br>
+Hi, I'm Shreyash Jadhav, a final-year B.Tech student in Electronics and Computer Engineering with a strong interest in Artificial Intelligence, Machine Learning, Embedded Systems, and Web Development. I enjoy building innovative projects that combine AI and software to solve real-world problems.<br><br>I have worked on AI-powered applications, Edge AI systems, and hackathon projects using Python, TensorFlow, PyTorch, NLP, and modern AI tools. I am constantly learning new technologies, exploring Agentic AI and Generative AI, and looking for opportunities to create impactful solutions through technology.<br>
 
 
 ## 🌐 Socials:
